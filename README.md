@@ -13,7 +13,7 @@
 
 **Dan's Contribution:** 
 
-**Formula:**
+**Formulas:**
 
 Formulas for Math Conversions:
 

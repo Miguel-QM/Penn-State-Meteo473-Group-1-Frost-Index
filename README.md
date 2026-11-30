@@ -40,7 +40,7 @@ Formulas for Index Weights:
         
         0.25 * precip_contribution +
         
-        0.15 * wind_contribution)
+        0.15 * wind_contribution )
         
 
 **Execution Instructions:**

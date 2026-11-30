@@ -1,9 +1,8 @@
 # Penn State Meteo473 Group 1 Frost Index
-For the Frost Index scale, a 0 identifies conditions that are too warm for frost or ice development on a windshield. 1-35 identify that there is a low threat of this ice or frost development. This low threat is because below-freezing temperatures are present, but that the air is dry or wind is too strong for accumulation. This would just mean that patchy frost is possible. 36-70 display a moderate threat of ice or frost development, as cold, calm, and humid conditions are present. There could be morning frost or snow during this threshold. Lastly, 71-100 identify that there is a high threat of frost or ice development. There are below-freezing temperatures, or winter precipitation present that will ensure that there is something on the windshield that needs to be tended to.
-Audience:
-Index Categories:
-Update Time:
-Limitations:
-Anna's Contribution:
-Miguel's Contribution:
-Dan's Contribution:
+Audience: Intended audience for this index is users that anticipate winter precipitation or the possibility of winter precipitation impacting their vehicle. This would mostly be tailored to northern U.S. regions and would be utilized in winter months where frost could appear when there isn't necessarily only winter precipitation possible.
+Index Categories: For the Frost Index scale, a 0 identifies conditions that are too warm for frost or ice development on a windshield. 1-35 identify that there is a low threat of this ice or frost development. This low threat is because below-freezing temperatures are present, but that the air is dry or wind is too strong for accumulation. This would just mean that patchy frost is possible. 36-70 display a moderate threat of ice or frost development, as cold, calm, and humid conditions are present. There could be morning frost or snow during this threshold. Lastly, 71-100 identify that there is a high threat of frost or ice development. There are below-freezing temperatures, or winter precipitation present that will ensure that there is something on the windshield that needs to be tended to.
+Update Time: 10AM on Monday, November 30th
+Limitations: Limitations to the index are time of day, as solar radiation could impact temperatures and change the index presentation, as well as time of year. This index will not be easily utilized in summer months, as temperatures will not be low enough to be part of any of the index categories. Additionally, precipitation rates are not accounted for, so the index will not reflect a difference between weather events such as light flurries vs. heavier snowfall. This might limit the audience's preference for using the index.
+Anna's Contribution: 
+Miguel's Contribution:  
+Dan's Contribution: 

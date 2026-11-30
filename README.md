@@ -15,19 +15,32 @@
 
 **Formula:**
 
-Formulas for Math Covnersions:
+Formulas for Math Conversions:
+
 temp_f = (peak_frame["t"].values - 273.15) * 9/5 + 32
+
 dewp_f = (peak_frame["d2m"].values - 273.15) * 9/5 + 32
+
 rh_pct = np.clip(peak_frame["r"].values, 0, 100)
+
 wind_kt = np.hypot(peak_frame["u"].values * 1.94384, peak_frame["v"].values * 1.94384)
+
 ptype_val = peak_frame["ptype"].values
 
+
 Formulas for Index Weights:
+
  index = 100 * (
+ 
         0.30 * temp_contribution +
+        
         0.15 * rh_contribution +
+        
         0.15 * dew_contribution +
+        
         0.25 * precip_contribution +
+        
         0.15 * wind_contribution)
+        
 
 **Execution Instructions:**

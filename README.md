@@ -7,7 +7,7 @@
 
 **Limitations:** Limitations to the index are time of day, as solar radiation could impact temperatures and change the index presentation, as well as time of year. This index will not be easily utilized in summer months, as temperatures will not be low enough to be part of any of the index categories. Additionally, precipitation rates are not accounted for, so the index will not reflect a difference between weather events such as light flurries vs. heavier snowfall. This might limit the audience's preference for using the index.
 
-**Anna's Contribution:** 
+**Anna's Contribution:** Wrote the ReadMe file description and converted code from the milestones into a separate file and uploaded them. 
 
 **Miguel's Contribution:** 
 

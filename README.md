@@ -44,5 +44,6 @@ Formulas for Index Weights:
         
         0.15 * wind_contribution )
 
+**Example Image of Index Results:**
 <img width="1484" height="886" alt="threat_132" src="https://github.com/user-attachments/assets/3fdd468a-1c89-40fa-9e86-f99281268e65" />
 

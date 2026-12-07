@@ -7,7 +7,7 @@
 
 **Limitations:** Limitations to the index are time of day, as solar radiation could impact temperatures and change the index presentation, as well as time of year. This index will not be easily utilized in summer months, as temperatures will not be low enough to be part of any of the index categories. Additionally, precipitation rates are not accounted for, so the index will not reflect a difference between weather events such as light flurries vs. heavier snowfall. This might limit the audience's preference for using the index.
 
-**Steps for Completion:** The python scripts provided are separated for user ease by dividing each milestone notebook into 3 parts. MS1 scripts (in order of completion) are: "Data_Check," "Creating_a_Case," and "Investigate_ForecastTime." MS2 scripts (in order of completion) are: "Creating_Cases_initialize_Index," "Plotting_Cases," and "Plot_Timesteps." These python files are code files that can be copied and pasted for utilization with your specific model or timestep. They are separated as so to hopefully allow the user to see the different steps and correct mistakes if they are made within certain sections, rather than locating where a mistake is within a long script with all of the necessary steps.
+**Execution Instructions:** The python scripts provided are separated for user ease by dividing each milestone notebook into 3 parts. MS1 scripts (in order of completion) are: "Data_Check," "Creating_a_Case," and "Investigate_ForecastTime." MS2 scripts (in order of completion) are: "Creating_Cases_initialize_Index," "Plotting_Cases," and "Plot_Timesteps." These python files are code files that can be copied and pasted for utilization with your specific model or timestep. They are separated as so to hopefully allow the user to see the different steps and correct mistakes if they are made within certain sections, rather than locating where a mistake is within a long script with all of the necessary steps.
 
 **Anna's Contribution:** Wrote the ReadMe file description and converted code from the milestones into separate files and uploaded them. 
 
@@ -43,6 +43,6 @@ Formulas for Index Weights:
         0.25 * precip_contribution +
         
         0.15 * wind_contribution )
-        
 
-**Execution Instructions:**
+<img width="1484" height="886" alt="threat_132" src="https://github.com/user-attachments/assets/3fdd468a-1c89-40fa-9e86-f99281268e65" />
+

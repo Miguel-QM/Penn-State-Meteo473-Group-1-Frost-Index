@@ -9,7 +9,7 @@
 
 **Steps for Completion:** The python scripts provided are separated for user ease by dividing each milestone notebook into 3 parts. MS1 scripts (in order of completion) are: "Data_Check," "Creating_a_Case," and "Investigate_ForecastTime." MS2 scripts (in order of completion) are: "Creating_Cases_initialize_Index," "Plotting_Cases," and "Plot_Timesteps." These python files are code files that can be copied and pasted for utilization with your specific model or timestep. They are separated as so to hopefully allow the user to see the different steps and correct mistakes if they are made within certain sections, rather than locating where a mistake is within a long script with all of the necessary steps.
 
-**Anna's Contribution:** Wrote the ReadMe file description and converted code from the milestones into a separate file and uploaded them. 
+**Anna's Contribution:** Wrote the ReadMe file description and converted code from the milestones into separate files and uploaded them. 
 
 **Miguel's Contribution:** 
 

@@ -51,11 +51,16 @@ ECMWF 00Z run, January 24, 2026 – March 3, 2026, 0–240h at 6h intervals
 ### Sub-Index Normalization (0 to 1 Scale)
 Before multiplying by the weights above, each variable is scaled between 0 and 1 so that 0 means conditions are too warm, dry, or windy for frost, and 1 means conditions are ideal for frost or ice buildup on a windshield:
 
-* **Temperature (`temp_contribution`, 30% weight):** Temperatures above `[36 °F]` are set to 0 since it is too warm for frost. Between `[36 °F]` and `[28 °F]`, the score scales linearly from 0 to 1, and anything at or below `[28 °F]` gets a full 1. (If temperatures are above freezing, the final index is also masked to 0).
-* **Dewpoint (`dew_contribution`, 15% weight):** Uses the spread between temperature and dewpoint (`temp_f - dewp_f`). When the spread is `[2 °F]` or less, the air is close to saturation and gets a 1. It scales down to 0 once the spread is wider than `[10 °F]`.
-* **Relative Humidity (`rh_contribution`, 15% weight):** Scales linearly from 0 at `[50%]` humidity up to 1 at `[90%]` or higher, since higher moisture makes frost much more likely to form.
-* **Precipitation Type (`precip_contribution`, 25% weight):** Based on the ECMWF `ptype` codes. Freezing rain (`3`) and freezing drizzle (`12`) get a 1 because they glaze windshields quickly. Snow (`5`), wet snow (`6`), rain/snow mix (`7`), and sleet (`8`) get `[0.8]`. Plain rain (`1`) and no precipitation (`0`) get 0.
-* **Wind Speed (`wind_contribution`, 15% weight):** Calm winds help frost form, while strong winds mix the air and prevent it. Winds at or below `[3 kt]` get a 1, scaling down to 0 once winds pass `[15 kt]`.
+* **Temperature (`temp_contribution`, 30% weight):** Anything above 36 °F is set to 0 since it is too warm for frost. Between 36 °F and 32 °F, the score scales from 0.1 to 0.6. Between 32 °F and 0 °F, it scales from 0.6 to 1, and anything at or below 0 °F gets a full 1.
+* **Dewpoint (`dew_contribution`, 15% weight):** Uses the dewpoint depression (temperature minus dewpoint). When dewpoint equals temperature (0 °F spread), the air is saturated and gets a 1. Any spread greater than 0 °F gets a 0.
+* **Relative Humidity (`rh_contribution`, 15% weight):** Sets 100% relative humidity to 1 since full saturation is needed for frost, while anything at 99% or below gets a 0.
+* **Precipitation Type (`precip_contribution`, 25% weight):** Based on the ECMWF `ptype` codes. Snow gets 1, sleet (ice pellets) scales between 0.8 and 1, freezing rain scales between 0.7 and 0.9, and plain rain gets 0.
+* **Wind Speed (`wind_contribution`, 15% weight):** Calm winds help frost form, while strong winds mix warmer air downward and prevent it. Winds at or below 5 kt get a 1, scaling down from 1 to 0 between 5 kt and 30 kt, and anything at or above 30 kt gets a 0.
+
+### Team Contributions:
+* **Anna Ruhl:**
+* **Miguel :**
+* **Dan :** 
 
 ### Formulas:
 

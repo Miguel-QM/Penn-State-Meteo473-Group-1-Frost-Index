@@ -70,7 +70,7 @@ Before multiplying by the weights above, each variable is scaled between 0 and 1
 ### Team Contributions:
 * **Anna Ruhl:** Wrote the ReadMe file description and converted code from the milestones into separate files. Also formatted the AI disclosure form and the gitignore.
 * **Miguel :**
-* **Dan :** 
+* **Dan :** editted converted code and uploaded to gitbuh 
 
 ### Formulas:
 

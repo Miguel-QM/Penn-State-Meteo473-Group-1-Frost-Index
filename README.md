@@ -20,7 +20,11 @@ For the Frost Index scale, a 0 identifies conditions that are too warm for frost
 Limitations to the index are time of day, as solar radiation could impact temperatures and change the index presentation, as well as time of year. This index will not be easily utilized in summer months, as temperatures will not be low enough to be part of any of the index categories. Additionally, precipitation rates are not accounted for, so the index will not reflect a difference between weather events such as light flurries vs. heavier snowfall. This might limit the audience's preference for using the index.
 
 ### Execution Instructions: 
-The python scripts provided are separated for user ease by dividing each milestone notebook into 3 parts. MS1 scripts (in order of completion) are: "Data_Check," "Creating_a_Case," and "Investigate_ForecastTime." MS2 scripts (in order of completion) are: "Creating_Cases_initialize_Index," "Plotting_Cases," and "Plot_Timesteps." These python files are code files that can be copied and pasted for utilization with your specific model or timestep. They are separated as so to hopefully allow the user to see the different steps and correct mistakes if they are made within certain sections, rather than locating where a mistake is within a long script with all of the necessary steps.
+The python scripts provided are separated for user ease by dividing each milestone notebook into 3 parts.
+
+MS1 scripts (in order of completion) are: "Data_Check," "Creating_a_Case," and "Investigate_ForecastTime." MS2 scripts (in order of completion) are: "Creating_Cases_initialize_Index," "Plotting_Cases," and "Plot_Timesteps." 
+
+These python files are code files that can be copied and pasted for utilization with your specific model or timestep. They are separated as so to hopefully allow the user to see the different steps and correct mistakes if they are made within certain sections, rather than locating where a mistake is within a long script with all of the necessary steps.
 
 ### Model & Data Source:
 ECMWF 00Z run, January 24, 2026 – March 3, 2026, 0–240h at 6h intervals

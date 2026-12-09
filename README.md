@@ -6,6 +6,13 @@ Intended audience for this index is users that anticipate winter precipitation o
 ### Index Categories:
 For the Frost Index scale, a 0 identifies conditions that are too warm for frost or ice development on a windshield. 1-35 identify that there is a low threat of this ice or frost development. This low threat is because below-freezing temperatures are present, but that the air is dry or wind is too strong for accumulation. This would just mean that patchy frost is possible. 36-70 display a moderate threat of ice or frost development, as cold, calm, and humid conditions are present. There could be morning frost or snow during this threshold. Lastly, 71-100 identify that there is a high threat of frost or ice development. There are below-freezing temperatures, or winter precipitation present that will ensure that there is something on the windshield that needs to be tended to.
 
+| Index Range | Threat Level | Atmospheric Conditions | Expected Windshield Impact |
+| :---: | :--- | :--- | :--- |
+| **0** | **None** | Temperatures are too warm for frost or ice development. | No scraping or brushing needed. |
+| **1–35** | **Low Threat** | Below-freezing temperatures are present, but the air is dry or winds are too strong for major accumulation. | Patchy frost is possible. |
+| **36–70** | **Moderate Threat** | Cold, calm, and humid conditions are present. | Morning frost or light snow buildup is possible. |
+| **71–100** | **High Threat** | Below-freezing temperatures and/or winter precipitation are present. | Frost, snow, or ice will be on the windshield and need to be cleared before driving. |
+
 ### Update Time:
 10AM on Monday, December 7th
 

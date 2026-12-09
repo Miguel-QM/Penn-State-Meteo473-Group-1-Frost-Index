@@ -68,7 +68,7 @@ Before multiplying by the weights above, each variable is scaled between 0 and 1
 * **Wind Speed (`wind_contribution`, 15% weight):** Calm winds help frost form, while strong winds mix warmer air downward and prevent it. Winds at or below 5 kt get a 1, scaling down from 1 to 0 between 5 kt and 30 kt, and anything at or above 30 kt gets a 0.
 
 ### Team Contributions:
-* **Anna Ruhl:** Wrote the ReadMe file description and converted code from the milestones into separate files and uploaded them. Also formatted the AI disclosure form and the gitignore.
+* **Anna Ruhl:** Wrote the ReadMe file description and converted code from the milestones into separate files. Also formatted the AI disclosure form and the gitignore.
 * **Miguel :**
 * **Dan :** 
 

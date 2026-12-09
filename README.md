@@ -18,29 +18,28 @@ The python scripts provided are separated for user ease by dividing each milesto
 ### Model & Data Source:
 ECMWF 00Z run, January 24, 2026 – March 3, 2026, 0–240h at 6h intervals
 
-**Variables used from ECMWF:**
-* t - Temperature
-* d2m - Dew Point Temperature
-* r - Relative Humidity
-* u - Wind U-Component (east-west wind speed)
-* v - Wind V-Component (north-south wind speed)
-* ptype - Precipitation Type
+**Variables Used from ECMWF:**
 
-**Precipitation Type Codes:**
-* 0 - No Precipitation
-* 1 - Rain
-* 2 - Thunderstorm
-* 3 - Freezing Rain
-* 4 - Mixed/Ice
-* 5 - Snow
-* 6 - Wet Snow
-* 7 - Mixture of Rain and Snow
-* 8 - Ice Pellets (Sleet)
-* 9 - Graupel
-* 10 - Hail
-* 11 - Drizzle
-* 12 - Freezing Drizzle
-* 255 - Missing
+| Variable | Description | Raw Units | Converted Units |
+| :--- | :--- | :--- | :--- |
+| `t` | Air Temperature | Kelvin (`K`) | Fahrenheit (`°F`) |
+| `d2m` | 2m Dew Point Temperature | Kelvin (`K`) | Fahrenheit (`°F`) |
+| `r` | Relative Humidity | Percent (`%`) | Percent (`%`) |
+| `u` | Wind U-Component (east–west speed) | `m/s` | Combined into Knots (`kt`) |
+| `v` | Wind V-Component (north–south speed) | `m/s` | Combined into Knots (`kt`) |
+| `ptype` | Precipitation Type | WMO Code | Dimensionless Weight |
+
+**Precipitation Type Codes (`ptype`):**
+
+| Code | Precipitation Type | Code | Precipitation Type |
+| :---: | :--- | :---: | :--- |
+| **0** | No Precipitation | **7** | Mixture of Rain and Snow |
+| **1** | Rain | **8** | Ice Pellets (Sleet) |
+| **2** | Thunderstorm | **9** | Graupel |
+| **3** | Freezing Rain | **10** | Hail |
+| **4** | Mixed / Ice | **11** | Drizzle |
+| **5** | Snow | **12** | Freezing Drizzle |
+| **6** | Wet Snow | **255** | Missing |
 
 ### Sub-Index Normalization (0 to 1 Scale)
 Before multiplying by the weights above, each variable is scaled between 0 and 1 so that 0 means conditions are too warm, dry, or windy for frost, and 1 means conditions are ideal for frost or ice buildup on a windshield:

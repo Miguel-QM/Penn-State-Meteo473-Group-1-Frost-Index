@@ -2,7 +2,7 @@
 **Group contributions:** [Name — actual work performed, coordination/testing role]
 
 * Anna Ruhl - Wrote the ReadMe file description and converted code from the milestones into separate files. Also formatted the AI disclosure form and the gitignore.
-* Miguel Quercia Marcano - 
+* Miguel Quercia Marcano - Created the GitHub repository. Added in the MS1 and MS2 notebooks under the notebooks section. Created the "docs", "notebooks", and "scripts" folders for team members to fill. 
 * Dan Small - 
 
 **AI disclosure:** Name tools, prompts/task categories, affected snippets, and your own verification, or state explicitly “No generative AI was used.” Follow the phased course policy.

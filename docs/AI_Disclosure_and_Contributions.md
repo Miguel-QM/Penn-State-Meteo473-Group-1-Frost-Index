@@ -1,7 +1,7 @@
 ### Team contributions and AI disclosure
 **Group contributions:** [Name — actual work performed, coordination/testing role]
 
-* Anna Ruhl - 
+* Anna Ruhl - Wrote the ReadMe file description and converted code from the milestones into separate files and uploaded them. I also formatted the AI disclosure form.
 * Miguel Quercia Marcano - 
 * Dan Small - 
 

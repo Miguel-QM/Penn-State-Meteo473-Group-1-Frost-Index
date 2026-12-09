@@ -14,7 +14,7 @@ For the Frost Index scale, a 0 identifies conditions that are too warm for frost
 | **71–100** | **High Threat** | Below-freezing temperatures and/or winter precipitation are present. | Frost, snow, or ice will be on the windshield and need to be cleared before driving. |
 
 ### Update Time:
-10AM on Monday, December 7th
+12AM on Wednesday, December 9th
 
 ### Limitations:
 Limitations to the index are time of day, as solar radiation could impact temperatures and change the index presentation, as well as time of year. This index will not be easily utilized in summer months, as temperatures will not be low enough to be part of any of the index categories. Additionally, precipitation rates are not accounted for, so the index will not reflect a difference between weather events such as light flurries vs. heavier snowfall. This might limit the audience's preference for using the index.

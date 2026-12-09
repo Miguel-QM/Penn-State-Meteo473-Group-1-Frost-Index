@@ -57,13 +57,6 @@ Before multiplying by the weights above, each variable is scaled between 0 and 1
 * **Precipitation Type (`precip_contribution`, 25% weight):** Based on the ECMWF `ptype` codes. Freezing rain (`3`) and freezing drizzle (`12`) get a 1 because they glaze windshields quickly. Snow (`5`), wet snow (`6`), rain/snow mix (`7`), and sleet (`8`) get `[0.8]`. Plain rain (`1`) and no precipitation (`0`) get 0.
 * **Wind Speed (`wind_contribution`, 15% weight):** Calm winds help frost form, while strong winds mix the air and prevent it. Winds at or below `[3 kt]` get a 1, scaling down to 0 once winds pass `[15 kt]`.
 
-
-**Anna's Contribution:** Wrote the ReadMe file description and converted code from the milestones into separate files and uploaded them. 
-
-**Miguel's Contribution:** 
-
-**Dan's Contribution:** 
-
 ### Formulas:
 
 **Formulas for Math Conversions:**

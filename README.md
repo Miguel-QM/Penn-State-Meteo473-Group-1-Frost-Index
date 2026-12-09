@@ -17,28 +17,30 @@ The python scripts provided are separated for user ease by dividing each milesto
 
 ### Model & Data Source:
 ECMWF 00Z run, January 24, 2026 – March 3, 2026, 0–240h at 6h intervals
+
 **Variables used from ECMWF:**
-        t - Temperature
-        d2m - Dew Point Temperature
-        r - Relative Humidity
-        u - Wind U-Component (east-west wind speed)
-        v - Wind V-Component (north-south wind speed)
-        ptype - Precipitation Type
-Precipitation Type Codes:
-        0 - No Precipitation
-        1 - Rain
-        2 - Thunderstorm
-        3 - Freezing Rain
-        4 - Mixed/Ice
-        5 - Snow
-        6 - Wet Snow
-        7 - Mixture of Rain and Snow
-        8 - Ice Pellets (Sleet)
-        9 - Graupel
-        10 - Hail
-        11 - Drizzle
-        12 - Freezing Drizzle
-        255 - Missing
+* t - Temperature
+* d2m - Dew Point Temperature
+* r - Relative Humidity
+* u - Wind U-Component (east-west wind speed)
+* v - Wind V-Component (north-south wind speed)
+* ptype - Precipitation Type
+
+**Precipitation Type Codes:**
+* 0 - No Precipitation
+* 1 - Rain
+* 2 - Thunderstorm
+* 3 - Freezing Rain
+* 4 - Mixed/Ice
+* 5 - Snow
+* 6 - Wet Snow
+* 7 - Mixture of Rain and Snow
+* 8 - Ice Pellets (Sleet)
+* 9 - Graupel
+* 10 - Hail
+* 11 - Drizzle
+* 12 - Freezing Drizzle
+* 255 - Missing
 
 ### Sub-Index Normalization (0 to 1 Scale)
 Before multiplying by the weights above, each variable is scaled between 0 and 1 so that 0 means conditions are too warm, dry, or windy for frost, and 1 means conditions are ideal for frost or ice buildup on a windshield:

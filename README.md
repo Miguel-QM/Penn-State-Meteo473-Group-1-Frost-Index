@@ -69,7 +69,7 @@ Before multiplying by the weights above, each variable is scaled between 0 and 1
 
 ### Team Contributions:
 * **Anna Ruhl:** Wrote the ReadMe file description and converted code from the milestones into separate files. Also formatted the AI disclosure form and the gitignore.
-* **Miguel :**
+* **Miguel :** Created the GitHub repository. Added in the MS1 and MS2 notebooks under the notebooks section. Created the "docs", "notebooks", and "scripts" folders for team members to fill. Also added in the LICENSE section of the repository. Added the group website URL under the "About" section.
 * **Dan :** editted converted code and uploaded to github 
 
 ### Formulas:

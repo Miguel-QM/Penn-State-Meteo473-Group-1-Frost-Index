@@ -15,4 +15,4 @@
 
 * Anna Ruhl - After implementing these formatting examples into GitHub, I clicked "commit changes" and then edited the code again as needed so that it looked good and read nicely.
 * Miguel Quercia Marcano - 
-* Daniel Small - 
+* Daniel Small - After implementing the code needed for the website, I saved the work and made the appropriate changes the rest of the way to make the website read and look good 
